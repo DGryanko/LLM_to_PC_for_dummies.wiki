@@ -1,4 +1,4 @@
-[Главная](https://github.com/DGryanko/LLM_to_PC_for_dummies/wiki/Главная)
+[Главная](https://github.com/DGryanko/LLM_to_PC_for_dummies/wiki/Home)
 
 [FAQ](https://github.com/DGryanko/LLM_to_PC_for_dummies/wiki/FAQ)
 
