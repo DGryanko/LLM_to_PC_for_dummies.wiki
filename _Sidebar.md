@@ -8,7 +8,7 @@
 
 [llama.cpp: LLM модели на CPU](https://github.com/DGryanko/LLM_to_PC_for_dummies/wiki/llama.cpp:-LLM-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8-%D0%BD%D0%B0-CPU)
 
-[RP/ERP](https://github.com/DGryanko/LLM_to_PC_for_dummies/wiki/RP/ERP)
+[RP/ERP](https://github.com/DGryanko/LLM_to_PC_for_dummies/wiki/RP-ERP)
 
 [Термины](https://github.com/DGryanko/LLM_to_PC_for_dummies/wiki/Термины)
 
