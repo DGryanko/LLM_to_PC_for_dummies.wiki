@@ -1,6 +1,5 @@
-[Главная](https://github.com/DGryanko/LLM_to_PC_for_dummies/wiki/Главная)
-
-[FAQ](https://github.com/DGryanko/LLM_to_PC_for_dummies/wiki/FAQ)
+### [Главная](https://github.com/DGryanko/LLM_to_PC_for_dummies/wiki/Главная)
+### [FAQ](https://github.com/DGryanko/LLM_to_PC_for_dummies/wiki/FAQ)
 
 [Хороший бот в Telegram для общения с ChatGPT](https://github.com/DGryanko/LLM_to_PC_for_dummies/wiki/%D0%A5%D0%BE%D1%80%D0%BE%D1%88%D0%B8%D0%B9-%D0%B1%D0%BE%D1%82-%D0%B2-Telegram-%D0%B4%D0%BB%D1%8F-%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D1%8F-%D1%81-ChatGPT)
 
