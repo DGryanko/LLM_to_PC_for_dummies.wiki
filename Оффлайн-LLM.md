@@ -12,7 +12,7 @@
 
 ## Решения 
 
-В настоящее время есть два основных решения для запуска сетей: [tgw](https://github.com/oobabooga/text-generation-webui) и llama.cpp и его производные
+В настоящее время есть два основных решения для запуска сетей: [tgw](https://github.com/DGryanko/LLM_to_PC_for_dummies/wiki/TGW) и llama.cpp и его производные
 
 Плюсы TGW:
 - работа с видеокартой (обычно быстрая, но требует большого объема VRAM)
