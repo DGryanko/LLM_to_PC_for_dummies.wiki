@@ -2,7 +2,7 @@
 
 [FAQ](https://github.com/DGryanko/LLM_to_PC_for_dummies/wiki/FAQ)
 
-[Онлайн LLM / Телеграм](https://github.com/DGryanko/LLM_to_PC_for_dummies/wiki/%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-LLM)
+[Онлайн LLM / Телеграм боты](https://github.com/DGryanko/LLM_to_PC_for_dummies/wiki/%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-LLM)
 
 [Оффлайн LLM](https://github.com/DGryanko/LLM_to_PC_for_dummies/wiki/%D0%9E%D1%84%D1%84%D0%BB%D0%B0%D0%B9%D0%BD-LLM)
 
