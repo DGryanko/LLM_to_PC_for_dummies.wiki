@@ -10,7 +10,7 @@ https://habr.com/ru/articles/728298/
 
 ## Быстрый старт TGW (версия 2)
 
-* Скачиваем [TGW](https://github.com/oobabooga/text-generation-webui/releases/download/installers/oobabooga_windows.zip)
+* Скачиваем [TGW windows installer](https://github.com/oobabooga/text-generation-webui/releases/download/installers/oobabooga_windows.zip)
 * Распаковываем в корень диска (чтоб потом проблем не было)
 * Запускаем `start_windows.bat`
 * Выбираем наш путь: GPU - быстро, но надо хотя бы 6-8GB VRAM (желательно NVIDIA), CPU - медленнее, но если проц не совсем старый то можно запускать
